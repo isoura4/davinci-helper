@@ -369,7 +369,7 @@ if gpu_lspci.find("nvidia") != -1 :
 if gpu_lspci.find("amd") != -1 :
 
     #CHECKING WHICH VERSION OF THE IS IN USE
-    if os_version.find("40") != -1 or os_version.find("41") != -1 or os_version.find("42") != -1:
+    if os_version.find("40") != -1 or os_version.find("41") != -1 or os_version.find("42") != -1 or os_version.find("43") != -1:
 
         # STARTING THE DRIVER INSTALLATION
         install_amd_driver()

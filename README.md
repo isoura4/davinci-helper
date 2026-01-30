@@ -43,6 +43,7 @@ DaVinci Helper will help you with:
 
 Tested and working on:
 - Fedora Rawhide (experimental)
+- Fedora 43 (all spins)
 - Fedora 42 (all spins)
 - Fedora 41 (all spins)
 - Fedora 40 (all spins)
@@ -51,6 +52,7 @@ Tested and working on:
 - Ultramarine Linux 40 (experimental)
 - Ultramarine Linux 41 (experimental)
 - Ultramarine Linux 42 (experimental)
+- Ultramarine Linux 43 (experimental)
 
 ---
 
