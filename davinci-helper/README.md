@@ -9,22 +9,33 @@ DaVinci Helper will help you with :
 - Starting the official installation wizard
 - Applying all the necessary post install tricks to properly start DaVinci Resolve
 - Installing the necessary GPU drivers to make to correctly use your graphic card with DaVinci Resolve
+- Converting videos for compatibility with DaVinci Resolve Free
 
 
 ## What OSs are currently supported :
 Currently the app was tested only on these OSs :
-- Fedora 40 - All spins
-- Fedora 39 - All spins
-- Fedora 38 - All spins
+- Fedora Rawhide (experimental)
+- Fedora 43 (all spins)
+- Fedora 42 (all spins)
+- Fedora 41 (all spins)
+- Fedora 40 (all spins)
+- Nobara 41
 - Nobara 40
-- Nobara 39
-- Nobara 38
+- Ultramarine Linux 40 (experimental)
+- Ultramarine Linux 41 (experimental)
+- Ultramarine Linux 42 (experimental)
+- Ultramarine Linux 43 (experimental)
 
 ## What version of DaVinci are currently supported :
-Currently the app support only DaVinci Resolve 18.x.y. In the future will be added the support for DaVinci Resolve 19.
+- DaVinci Resolve 18.x.y
+- DaVinci Resolve 19.x.y
+- DaVinci Resolve 20.x.y
+- Both Free and Studio versions are supported.
 
 ## What GPUs are currently supported ?
-In this first releases only Nvidia GPUs will be supported because we don't have any AMD or Intel GPU where to test on. If you have and AMD or Intel GPU and want to support the project please help use testing the drivers or provide as an already working solution.
+- **Nvidia:** Desktop/mobile GPUs from the 1000 series to 5000 series
+- **AMD:** Dedicated GPUs from 5000 to 9000 series, plus iGPUs 780M, 880M, 890M
+- **Intel:** Intel ARC GPUs and some integrated GPUs
 
  ## Supported localization :
  - English
